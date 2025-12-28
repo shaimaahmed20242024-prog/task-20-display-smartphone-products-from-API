@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "glory";
+}
+
+@font-face {
+    font-family: "glory";
+    src: url(../fonts/Glory-Bold.ttf);
+    font-weight: 700;
+}
+
+.add_to_cart_button {
+    border-bottom-left-radius: 5px;
+}
+
+.remove_from_cart_button {
+    border-bottom-left-radius: 5px;
+}
+
+img {
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+.product_card {
+    min-height: 100%;
+}
+
+/* .product_card .iphone h3{
+    min-height: 67px;
+} */
+.filter.container {
+    display: grid;
+    grid-template-columns: 1.5fr 1.5fr 1fr;
+    gap: 10px
+}
+
+.fav_button-add {
+    border-bottom-right-radius: 5px;
+}
+
+.fav_button-delete {
+    border-bottom-right-radius: 5px;
+}
+
+.divider-box {
+    background: #b90505;
+    /* background: linear-gradient(to right,
+            #c00000 49%,
+            #c00000 51%);
+    color: white;
+    font-family: sans-serif; */
+}
+
+.divider {
+    border-left: 2px solid #ccc;
+    /* Width, style, and color of the line */
+    height: 100px;
+}
+
+.hours-box,
+.minutes-box,
+.seconds-box {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); 
+}
+.hours-box span,
+.minutes-box span,
+.seconds-box span
+{
+    font-size:60px;
+}
+.hours-box p,
+.minutes-box p,
+.seconds-box p {
+    background-color: #780303;
+    font-size:20px;
+}
+.timer-footer
+{
+    background-color: #780303;
+}
